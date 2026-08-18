@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 152">
+<rect width="144" height="152" rx="26" fill="#111"/>
+<g fill="#FFD400" transform="translate(6,4)">
+<circle cx="32" cy="30" r="19"/><circle cx="104" cy="36" r="9.5"/>
+<circle cx="31" cy="76" r="10"/><circle cx="68" cy="77" r="19"/><circle cx="104" cy="76" r="9.5"/>
+<circle cx="31" cy="114" r="9.5"/><circle cx="103" cy="118" r="19.5"/>
+</g>
+<text x="74" y="90" text-anchor="middle" font-family="Poppins,Arial,sans-serif" font-size="26" font-weight="700" fill="#111">N</text>
+</svg>
